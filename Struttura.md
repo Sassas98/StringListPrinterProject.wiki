@@ -26,11 +26,8 @@ while (running) {
     }
 }
 ```
-[!NOTE]
-Non usare più loop annidati, ma un unico loop con stato
+>[!NOTE]
+>Non usare più loop annidati, ma un unico loop con stato
 
 ---
 
-# 🎮 Comandi.md
-
-```markdown
