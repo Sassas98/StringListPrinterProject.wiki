@@ -15,7 +15,6 @@ MENU → DETTAGLIO → MENU
 ---
 
 Loop principale
-<details> <summary>Struttura logica</summary>
 ```java
 while (running) {
     if (stato == MENU) {
@@ -27,4 +26,11 @@ while (running) {
     }
 }
 ```
-</details>
+[!NOTE]
+Non usare più loop annidati, ma un unico loop con stato
+
+---
+
+# 🎮 Comandi.md
+
+```markdown
