@@ -13,6 +13,7 @@
 
 ```text
 MENU → DETTAGLIO → MENU
+```
 
 ---
 
