@@ -20,4 +20,4 @@
 ---
 
 > [!WARNING]
-> Se si inserisce un id non valido, mostrare errore senza crash
+> Se si inserisce un id non valido, mostra errore senza crash
